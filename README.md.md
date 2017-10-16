@@ -78,12 +78,20 @@
 
 ## history 和hash路由
 
+- hui.netease.com
+- github.com
+
 | history   |  hash |
 |:------------------:| :----------------: |
 | http://hosts/channelData/3   | http://host/index.html#/channelData?id=3 |
 | 短链接（安全）              | 短链接会将#后面的截取掉           |
 | 需要在后端做url重定向 | 不需要后端来做重定向           |
 | url更简洁                  | url符号比较多?=&#等    |
+
+
+
+
+
 
 
 ## demo
