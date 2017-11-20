@@ -4,7 +4,7 @@
 
 ## 分享的目的
 
-## 5点价值
+## 12点价值
 
 
 1. 纯网页技术实现的app应用
@@ -31,8 +31,6 @@
 ### 实例 1 将WebApp 图标添加到主屏上
 ![](https://github.com/qihong1983/doc/blob/master/PWA_%E5%B0%86%E5%9B%BE%E6%A0%87%E5%A1%AB%E5%8A%A0%E5%88%B0%E4%B8%BB%E5%B1%8F%E5%B9%95%E4%B8%8Amp4.gif)
 ### 实例 2 通过主屏上图标打开的表现
-
-![](https://github.com/qihong1983/doc/blob/master/PWA_%E7%82%B9%E5%87%BB%E5%9B%BE%E6%A0%87%E6%98%BE%E7%A4%BA%E6%BB%A1%E5%B1%8F%E7%9A%84app.gif)
 
 ### 实例 3 webpack offline-plugin 插件的表现
 
