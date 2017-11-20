@@ -30,6 +30,8 @@
 
 ### 实例 1
 
+![](https://github.com/qihong1983/doc/blob/master/PWA_%E5%B0%86%E5%9B%BE%E6%A0%87%E5%A1%AB%E5%8A%A0%E5%88%B0%E4%B8%BB%E5%B1%8F%E5%B9%95%E4%B8%8Amp4.gif)
+
 ### 实例 2
 
 
