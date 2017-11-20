@@ -1,6 +1,6 @@
 # 渐进式网页应用 PWA (Progressive Web Apps)
 
-> 这是 2016 年，Google I/O 大会上提出一个 Next Web Generation 的概念。这并不是描述一个技术，而是一些技术的合集。
+> 这是 2016 年，Google I/O 大会上提出一个的概念。这并不是描述一个技术，而是一些技术的合集。
 
 ## 分享的目的
 
