@@ -26,14 +26,15 @@
 - 用户习惯（让用户习惯于网页可以离线工作真不是短期可以达到的）
 
 ## 第三方实例演示（便于了解）
+> 推送通知没法演示
 
-
-### 实例 1
-
+### 实例 1 将WebApp 图标添加到主屏上
 ![](https://github.com/qihong1983/doc/blob/master/PWA_%E5%B0%86%E5%9B%BE%E6%A0%87%E5%A1%AB%E5%8A%A0%E5%88%B0%E4%B8%BB%E5%B1%8F%E5%B9%95%E4%B8%8Amp4.gif)
+### 实例 2 通过主屏上图标打开的表现
 
-### 实例 2
+### 实例 3 webpack offline-plugin 插件的表现
 
+### 实例 4 PC Web chrome 和 filefox 断网的表现
 
 
 ## 参考文章
