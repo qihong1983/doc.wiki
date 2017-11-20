@@ -6,38 +6,38 @@
 
 ## 5点价值
 
-|  价值  | 描述        | 
-|------:| :----------- |
-|纯网页技术实现的app应用  |  1. ui界面不需要经过java或oc的编辑   
-               2. 不需要打包，上传到appStore里或安卓机锋市场等. 
-3. 不需要审核app     |
-| vue   |70,380      | 
-| angular|28,792      |
-| jQuery |46,718      |
 
 1. 纯网页技术实现的app应用
-- ui界面不需要经过java或oc的编辑  
-
-1. 纯网页技术实现的app应用
+1. ui界面不需要经过java或oc的编辑   
+1. 不需要打包，上传到appStore里或安卓机锋市场等. 
+1. 不需要通过appStore和安卓机锋市场审核app
+1. 用户不需要下载安装
 1. 用户可以在安装前就体验你的 app
-1. 
-2. WebApp可以像
-
-1. 不需要通过 AppStore 下载 app。app 会自动升级不需要用户升级。
 1. 用户会受到‘安装’的提示，点击安装会增加一个图标到用户首屏。
 1. 被打开时，PWA 会展示一个有吸引力的闪屏。
 1. chrome 提供了可选选项，可以使 PWA 得到全屏体验。
 1. 必要的文件会被本地缓存，因此会比标准的web app 响应更快（也许也会比native app响应快）
+1. 接收推送通知 
+1. PC web 可适用，本机测试了一下chrome 和 firefox
 
 ## 缺点 
-门槛不低（要求 HTTPS；Service Worker也需要学习）；
-浏览器支持（主要是Safari不愿意支持，只是在5年计划里提了一嘴）；
-用户习惯（让用户习惯于网页可以离线工作真不是短期可以达到的）。
+门槛不低（要求 HTTPS；Service Worker也需要学习）
+浏览器支持（主要是Safari不愿意支持，只是在5年计划里提了一嘴）
+用户习惯（让用户习惯于网页可以离线工作真不是短期可以达到的）
 
-## 事例演示（便于了解）
+## 第三方实例演示（便于了解）
 
-### 1. c
+
+### 实例 1
+
+### 实例 2
+
+
 
 ## 参考文章
 
-* https://segmentfault.com/a/1190000008880637
+1. https://segmentfault.com/a/1190000008880637
+1. [https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/]
+1. discipled.me
+1. [clipboard.com]
+1. offline-plugin.now.sh
