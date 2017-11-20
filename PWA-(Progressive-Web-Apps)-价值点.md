@@ -1,6 +1,5 @@
-# 终于了解这个PWA这货的价值点在哪了
+# 渐进式网页应用 PWA (Progressive Web Apps)
 
-> 渐进式网页应用 PWA (Progressive Web Apps) 这个方案的价值点
 
 ## 分享的目的
 
