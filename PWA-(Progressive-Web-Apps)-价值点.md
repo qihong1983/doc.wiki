@@ -39,5 +39,5 @@
 1. https://segmentfault.com/a/1190000008880637
 1. https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/
 1. discipled.me
-1. [clipboard.com]
+1. flipboard.com
 1. offline-plugin.now.sh
