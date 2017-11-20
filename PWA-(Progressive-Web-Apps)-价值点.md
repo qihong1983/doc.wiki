@@ -40,6 +40,7 @@
 
 ### 实例 4 PC Web chrome 和 filefox 断网的表现
 
+![](https://github.com/qihong1983/doc/blob/master/PWA_no_network.gif)
 
 ## 参考文章
 
