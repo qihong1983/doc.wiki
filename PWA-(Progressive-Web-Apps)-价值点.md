@@ -1,5 +1,7 @@
 # 终于了解这个PWA这货的价值点在哪了
 
+> 渐进式网页应用 PWA (Progressive Web Apps) 这个方案的价值点
+
 ## 分享的目的
 
 > 这是一个针对WebApp的,对我这等门外汉觉得PWA的WebApp和NativeApp一样
