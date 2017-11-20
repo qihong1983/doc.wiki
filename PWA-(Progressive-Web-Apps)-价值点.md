@@ -38,9 +38,15 @@
 
 ![](https://github.com/qihong1983/doc/blob/master/PWA_offline.gif)
 
-### 实例 4 PC Web chrome 和 filefox 断网的表现
+### 实例 4 PC Web chrome 和 filefox 断网的表现 ssr+pwa
 
 ![](https://github.com/qihong1983/doc/blob/master/PWA_no_network.gif)
+
+### 实例 5 推送通知
+
+![](https://github.com/qihong1983/doc/blob/master/notif.png)
+
+### 实例 6 flipboard 
 
 ## 参考文章
 
