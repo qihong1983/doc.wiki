@@ -36,6 +36,8 @@
 
 ### 实例 3 webpack offline-plugin 插件的表现
 
+![](https://github.com/qihong1983/doc/blob/master/PWA_offline.gif)
+
 ### 实例 4 PC Web chrome 和 filefox 断网的表现
 
 
