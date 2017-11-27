@@ -35,6 +35,7 @@
 |     TaffyDB      |   TaffyDB        |
 | jQuery          | jQuery           |
 | echarts          | echarts           |
+| pm2          |           |
 
 
 ##  cors + token
