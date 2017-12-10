@@ -44,7 +44,7 @@
 ``` json
 Mock.mock("/api/data/persion", "post", {
 	"status": true,
-        "msg": @word(3, 10),
+        "msg": "@word(3, 10)",
 	"data|10": [{
 		"id": "@natural(100, 1010)",
 		"brand": "@word(3, 10)",
