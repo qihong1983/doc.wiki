@@ -1,6 +1,12 @@
 # mock.js 价值点
 > 降低工作量，提高效率，降低出错率
 
+
+## 下载 按装 使用
+
+- npm install mockjs
+- import Mock from 'mockjs';
+
 ## mock.js与传统.json对比
 
 | .json | mock.js|
