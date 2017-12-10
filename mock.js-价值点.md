@@ -24,7 +24,7 @@
    "msg":"success"
    "data": [{
      "name" : "xiaohong",
-     "age": 28,
+     "age" : 28,
      "price": 300
    },{
      "name": "chenjing",
