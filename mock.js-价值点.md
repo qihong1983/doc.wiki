@@ -51,7 +51,7 @@
 > 查看demo ---> http://mockdemo.youyong.ba
 
 ``` json
-Mock.mock("/api/data/persion", "post", {
+Mock.mock("/a/api/data/persion", "post", {
 	"status": true,
         "msg": "@word(3, 10)",
 	"data|10": [{
