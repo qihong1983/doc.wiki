@@ -123,9 +123,9 @@
 
 | 启动方式 | 命令 |
 | :----: | :----   |
-| 本地开发 | ``` npm start ``` |
-| 发布到测试环境和生产环境 | ``` npm run dev ``` |
-| 调试测试环境和生产环境 | ``` npm run debug ``` |
+| 本地开发 | ```javascript npm start ``` |
+| 发布到测试环境和生产环境 | ```javascript npm run dev ``` |
+| 调试测试环境和生产环境 | ```javascript npm run debug ``` |
 
 
 
