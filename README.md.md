@@ -40,6 +40,85 @@
 |           |  webpack-dev-server         |
 
 
+## 技术栈保守的目录结构
+
+
+``` 
+
+/**
+ * 整体是线性目录结构
+ */
+
+.
+├── build                                                                       # 打包后的js文件
+│   ├── index.html
+│   └── webpack.assets.js                                   
+├── package.json
+├── src                                                                         # 源文件
+│   ├── actions                                                                 一、redux 的actions 
+│   │   ├── profileList
+│   │   │   ├── profileList.js
+│   │   └── userList
+│   │       └── userList.js
+│   ├── app.js                                                                  二、入口文件app.js
+│   ├── common                                                                  三、公共文件
+│   │   ├── chartConfigs.js                                                     1、echarts 全局配置模板
+│   │   └── utils.js                                                            2、全局方法
+│   ├── components                                                              四、页面组件
+│   │   ├── data
+│   │   │   └── data.js
+│   │   ├── dataLeftNav
+│   │   │   └── dataLeftNav.js
+│   │   ├── kpi
+│   │   │   ├── kpiDetail.js
+│   │   │   └── kpi.js
+│   │   ├── main.js                                                             1、组件入口文件
+│   │   ├── noAllow                                                             2、没有权限显示的组件
+│   │   │   └── noAllow.js
+│   │   ├── profile                                                             3、用户概况
+│   │   │   └── profileList.js
+│   │   ├── topNav                                                              4、顶部导航
+│   │   │   └── topNav.js
+│   │   ├── user                                                                5、用户列表
+│   │   │   └── userList.js
+│   │   └── userLeftNav                                                         6、用户左侧导航
+│   │       └── userLeftNav.js
+│   ├── mock                                                                    五、模拟接口
+│   │   ├── common                                                              1、全局接口
+│   │   │   └── global.js
+│   │   ├── profileList                                                         2、用户概况模块所需要的接口
+│   │   │   └── profileList.js
+│   │   └── userList                                                            3、用户列表模块所需要的接口
+│   │       ├── systemUser.json
+│   │       └── userList.js
+│   ├── reducers                                                                六、redux的reducer
+│   │   ├── data.js
+│   │   ├── profileList                                                         1、用户概况模块所需要的数据
+│   │   │   ├── profileList.js
+│   │   │   ├── Result.js
+│   │   │   └── TableColumns.js
+│   │   └── userList                                                            2、用户列表所需要的数据
+│   │       ├── addUser.js
+│   │       ├── list.js
+│   │       ├── listParam.js
+│   │       └── listTable.js
+│   ├── routers                                                                 七、路由配置
+│   │   └── config.js                                                           1、路由配置文件
+│   └── theme                                                                   八、页面样式所存放的文件
+│       ├── antd.css                                                            1、antd样式
+│       ├── channel.less                                                        2、改变后的全局样式
+│       ├── profile                                                             3、用户概况所需要的样式
+│       │   └── profile.css                                     
+│       └── topNav                                                              4、顶部导航所需要的样式
+│           └── topNav.css
+├── templates                                                                   # 页面模板
+│   └── demo.html                                               
+├── webpack.config.js                                                           # 本地环境
+├── webpack.push.config.js                                                      # 测试环境和生产环境
+└── yarn.lock                                                   
+
+```
+
 ##  cors + token
 
 > 初次需要后端帮忙--正式环境和测试环境服务器部署规范和管理规范,nginx转发等配置
