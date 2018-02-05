@@ -16,18 +16,19 @@
 
 ## 技术栈
 
-|  技术栈(提升）            | 技术栈(保守)    |
+
+|  技术栈(提升）ㄨ          | 技术栈(保守) √   |
 |:------------------:| :----------------: |
 | nginx  转发            |                   |
 | nodejs(express)            |                   |
 | react               | react              |
 | react-router （恶梦）      |react-router （恶梦）       |
 | history       |hash                     |
-| 动态路由切割         |                    |
+| 动态路由切割         |   动态路由切割                  |
 | redux              |redux               |
 | SSR（Server-sent Events）  |                    |
 | antd        |antd         |
-| es7-fetch          | es7-fetch        |
+| es7-fetch          | es7-fetch / reqwest       |
 |     cors      |           |
 |     token      |           |
 |     webpack      |   webpack        |
@@ -36,6 +37,7 @@
 | jQuery          | jQuery           |
 | echarts          | echarts           |
 | pm2          |           |
+|           |  webpack-dev-server         |
 
 
 ##  cors + token
