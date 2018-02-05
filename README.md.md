@@ -119,6 +119,13 @@
 
 ```
 
+## 启服务
+
+| 启动方式 | 命令 |
+| :----: | :----   |
+| 本地开发 | ``` npm start ``` |
+| 发布到测试环境和生产环境 | ``` npm run dev ``` |
+| 调试测试环境和生产环境 | ``` npm run debug ``` |
 
 
 
@@ -205,26 +212,6 @@
 - https://github.com/STRML/react-grid-layout
 - https://strml.github.io/react-grid-layout/examples/11-no-vertical-compact.html 【demo】
 - http://demo.thorpora.fr/ez-dashing/ 【demo】
-
-
-发现和调研
-
-
-react-dnd
-
-
-https://react-dnd.github.io/react-dnd/examples-nesting-drag-sources.html
-
-
-
-react-grid-layout
-
-
-https://github.com/STRML/react-grid-layout
-
-https://strml.github.io/react-grid-layout/examples/11-no-vertical-compact.html 【demo】
-
-http://demo.thorpora.fr/ez-dashing/ 【demo】
 
 
  
