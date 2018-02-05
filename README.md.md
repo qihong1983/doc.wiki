@@ -119,6 +119,9 @@
 
 ```
 
+
+
+
 ##  cors + token
 
 > 初次需要后端帮忙--正式环境和测试环境服务器部署规范和管理规范,nginx转发等配置
@@ -186,8 +189,42 @@
 - 同构的demo
 - 微信小程序
 
+## 自动化
+
+### 自动构建  ㄨ
+### 自动部署  ㄨ
+
+## 发现和调研
+
+### react-dnd
+
+- https://react-dnd.github.io/react-dnd/examples-nesting-drag-sources.html
+
+### react-grid-layout
+
+- https://github.com/STRML/react-grid-layout
+- https://strml.github.io/react-grid-layout/examples/11-no-vertical-compact.html 【demo】
+- http://demo.thorpora.fr/ez-dashing/ 【demo】
 
 
+发现和调研
+
+
+react-dnd
+
+
+https://react-dnd.github.io/react-dnd/examples-nesting-drag-sources.html
+
+
+
+react-grid-layout
+
+
+https://github.com/STRML/react-grid-layout
+
+https://strml.github.io/react-grid-layout/examples/11-no-vertical-compact.html 【demo】
+
+http://demo.thorpora.fr/ez-dashing/ 【demo】
 
 
  
