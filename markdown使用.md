@@ -10,6 +10,7 @@ cd 目录名 进入目录
 touch 文件名 创建文件
 mkdir 目录名称  创建目录
 vim(vi) 编辑器
+vim(vi) 编辑模式 a（下一个字符下） 
 vim(vi) 编辑模式 i（当前） 
 vim(vi) 编辑模式 o (另起一行做为编辑)
 vim(vi) 命令模工 ESC
