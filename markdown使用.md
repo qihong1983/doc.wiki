@@ -117,3 +117,11 @@ $(document).ready(function () {
 
   [1]: http://www.google.com/
   [runoob]: http://www.runoob.com/
+
+
+
+
+
+![RUNOOB 图标](http://static.runoob.com/images/runoob-logo.png)
+
+![RUNOOB 图标](http://static.runoob.com/images/runoob-logo.png "RUNOOB")
