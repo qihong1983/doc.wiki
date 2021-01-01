@@ -22,7 +22,9 @@ vim(vi) 复制 yy
 vim(vi) 粘贴 p
 vim(vi) ctrl+u 向上翻滚
 vim(vi) ctrl+d 向下翻滚
-
+vim(vi) shift + $ 行末
+vim(vi) shift + ^ 行首
+vim(vi) x 删除当前字符
 ```
 
 
