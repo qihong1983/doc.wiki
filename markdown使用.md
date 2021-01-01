@@ -1,3 +1,36 @@
+
+
+
+
+
+``` bash
+ls 查找目录和文件
+pwd 当前的位置
+cd 目录名 进入目录
+touch 文件名 创建文件
+mkdir 目录名称  创建目录
+vim(vi) 编辑器
+vim(vi) 编辑模式 i（当前） 
+vim(vi) 编辑模式 o (另起一行做为编辑)
+vim(vi) 命令模工 ESC
+vim(vi) 保存不退出  :w
+vim(vi) 不保存退出  :q
+vim(vi) 保存即退出 :x
+vim(vi) 上下左右移动  h（左）j(下) k(上) l (右)
+vim(vi) 剪切 dd
+vim(vi) 复制 yy 
+vim(vi) 粘贴 p
+vim(vi) ctrl+u 向上翻滚
+vim(vi) ctrl+d 向下翻滚
+
+```
+
+
+
+### ls
+> 查找目录和文件
+
+
 我展示的是一级标题
 =================
 
